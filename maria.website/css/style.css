@@ -1,0 +1,180 @@
+#main-content img {
+  display: block;       /* makes each image appear on its own line */
+  margin: 20px auto;    /* centers the image */
+  border-radius: 12px;  /* rounded corners */
+  max-width: 90%;       /* so it doesn’t overflow on small screens */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* subtle shadow */
+}
+
+#main-content {
+  background: url("https://i.pinimg.com/736x/e8/f2/f5/e8f2f5ac1446a01d37d75aa4301c554a.jpg") no-repeat center center;
+  background-size: cover;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+#main-content {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+#main-content.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#letter-popup {
+  opacity: 0;
+  transform: scale(0.8);
+  animation: popupIn 0.6s forwards ease;
+}
+
+@keyframes popupIn {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+/* Letters Page Styles */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+  color: #333;
+  padding: 50px 20px;
+}
+
+.wrap {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.letter {
+  background: #fff0f6;       /* light pink like paper */
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  text-align: left;          /* makes letters easier to read */
+  line-height: 1.6;
+  font-size: 1rem;
+  position: relative;
+}
+
+.letter h2 {
+  font-size: 1.3rem;
+  color: #ff4e88;
+  margin-bottom: 10px;
+}
+
+.back {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 20px;
+  background: #ff6f91;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.back:hover {
+  background: #ff3b6d;
+}
+
+/* Optional: images inside letters */
+.letter img {
+  display: block;
+  margin: 15px auto;
+  max-width: 90%;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+.letter {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.letter:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.back {
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.back:hover {
+  background: #ff3b6d;
+  transform: scale(1.05);
+}
+
+body {
+  background: linear-gradient(-45deg, #fbc2eb, #a6c1ee, #ffdde1, #ee9ca7);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+img {
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+img:hover {
+  transform: scale(1.05) rotate(1deg);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+button, .back {
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+button:hover, .back:hover {
+  transform: scale(1.05);
+}
+
+/* Generic button/links hover effect */
+#main-content button,
+#main-content a {
+  transition: transform 0.3s ease, background 0.3s ease, color 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover effect */
+#main-content button:hover,
+#main-content a:hover {
+  transform: scale(1.05);      /* slight zoom */
+  background: #ff3b6d;          /* color change */
+  color: #fff;                  /* text color change */
+}
+
+.back, .menu a {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 8px;
+  background: #ff6f91;
+  color: #fff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.back:hover, .menu a:hover {
+  transform: scale(1.05);
+  background: #ff3b6d;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3); /* optional shadow */
+}
+
+button, .back, .menu a {
+  transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+}
+
+

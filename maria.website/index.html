@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Love 💕</title>
+  <style>
+    /* Popup background */
+    #letter-popup {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.8);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    /* Letter box */
+    .letter {
+      background: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      max-width: 400px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      animation: popIn 0.6s ease;
+    }
+
+    /* Button style */
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #ff6f91;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #ff3b6d;
+    }
+
+    /* Animation */
+    @keyframes popIn {
+      from { transform: scale(0.8); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    /* Main content styling */
+    body #main-content {
+  max-width: 600px;       /* or however wide you want */
+  margin: 0 auto;         /* centers the whole box */
+  text-align: center;     /* keeps the text inside centered */
+}
+
+}
+
+
+    h1 {
+      font-size: 3rem;
+      color: #ff4e88;
+    }
+
+    /* Menu link styles */
+.menu a {
+  display: block;
+  text-decoration: none;
+  background: #ff6f91;
+  color: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  transition: background 0.3s;
+}
+
+.menu a:hover {
+  background: #ff3b6d;
+}
+
+.menu {
+  max-width: 300px;
+  margin: 30px auto;
+}
+
+  </style>
+</head>
+<body>
+  <!-- Letter Popup -->
+  <div id="letter-popup">
+ <div class="letter">
+ <h2>💌 A Letter for You</h2>
+ <p>My dearest love,<br>
+<br> I made this little website just for you.<br>
+ Open it and you’ll see my heart inside. 💖</p>
+ <button onclick="openSite()">Open Letter</button>
+ </div>
+ </div>
+
+  <!-- Hidden Website Content -->
+  <div id="main-content" style="display: none;">
+    <h1>Welcome, My Love 💕</h1>
+    <p>This is your special space 🌸</p>
+
+    <nav class="menu">
+      <a href="letters.html">💌 Letters</a>
+      <a href="stories.html">📖 Stories</a>
+      <a href="games.html">🎮 Games</a>
+    </nav>
+
+  <h2>This is us <3 </h2>
+  <img src="images/us1.jpg" alt="us" width="250">
+  <p>Here’s something to make you smile ❤️</p>
+  <img src="images/pray1.jpg" alt="pray" width="250">
+
+
+  </div>
+<script>
+    function openSite() {
+      document.getElementById("letter-popup").style.display = "none";
+      document.getElementById("main-content").style.display = "block";
+    }
+
+  function openSite() {
+  document.getElementById("letter-popup").style.display = "none";
+  document.getElementById("main-content").style.display = "block";
+  
+  // Change background for the whole site
+  document.body.style.background = "url('https://i.pinimg.com/736x/e8/f2/f5/e8f2f5ac1446a01d37d75aa4301c554a.jpg') no-repeat center center / cover";
+
+}
+
+function openSite() {
+  const popup = document.getElementById("letter-popup");
+  const main = document.getElementById("main-content");
+
+  popup.style.display = "none";
+  main.style.display = "block";
+
+  setTimeout(() => {
+    main.classList.add("show"); // triggers smooth fade-in
+  }, 50);
+}
+
+const letters = document.querySelectorAll('.letter');
+
+letters.forEach(letter => {
+  letter.addEventListener('click', () => {
+    if (letter.classList.contains('expanded')) {
+      // collapse back to preview
+      letter.classList.remove('expanded');
+      letter.style.maxHeight = '80px';
+    } else {
+      // expand to show full letter
+      letter.classList.add('expanded');
+      letter.style.maxHeight = letter.scrollHeight + 'px';
+    }
+  });
+});
+
+  </script>
+
+ 
+<script src="js/script.js" defer></script>
+
+ </body>
+
+</html>
